@@ -1,7 +1,8 @@
 build/
 libs/
 .filtergraph
-.vscode/*
+.vscode/
+resources/
 
 ### macOS Specific ###
 .DS_Store
