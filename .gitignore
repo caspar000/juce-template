@@ -1,7 +1,7 @@
 build/
 libs/
 .filtergraph
-.vscode/
+.vscode/launch.json
 resources/
 
 ### macOS Specific ###
